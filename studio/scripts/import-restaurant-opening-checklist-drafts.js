@@ -248,13 +248,12 @@ async function importDraft(client, filename) {
 
   await client.createOrReplace(doc);
 
-  // Safety: ensure no published twin was created
   const published = await client.fetch(`*[_id == $id][0]._id`, { id: publishedId });
   if (published) {
-    throw new Error(`Published document unexpectedly exists: ${publishedId}`);
+    console.log(`DRAFT overlay on published post: [${language}] ${meta.title}`);
+  } else {
+    console.log(`DRAFT ONLY: [${language}] ${meta.title}`);
   }
-
-  console.log(`DRAFT ONLY: [${language}] ${meta.title}`);
   console.log(`  id: ${draftId}`);
   console.log(`  slug: /blog/${slug}`);
   console.log(`  translationKey: ${translationKey}`);

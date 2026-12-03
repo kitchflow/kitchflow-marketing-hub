@@ -153,12 +153,6 @@ export function Navbar() {
               </div>
             </div>
             {navLink("/about", t("nav.about"))}
-            <a
-              href={DASHBOARD_DEMO_URL}
-              className="text-sm font-medium text-foreground/80 hover:text-foreground transition-colors"
-            >
-              {t("nav.demo")}
-            </a>
             <Link
               to="/"
               hash="faq"
@@ -174,6 +168,11 @@ export function Navbar() {
 
           <div className="hidden md:flex items-center gap-3">
             <LanguageSwitcher compact />
+            <a href={DASHBOARD_DEMO_URL}>
+              <Button size="sm" variant="outline">
+                {t("nav.demo")}
+              </Button>
+            </a>
             <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer">
               <Button size="sm">{t("nav.download")}</Button>
             </a>
@@ -237,11 +236,20 @@ export function Navbar() {
           <Link to="/contact" className="rounded-md px-2 py-2 text-base font-medium hover:bg-muted">
             {t("nav.contact")}
           </Link>
-          <div className="relative z-[70] flex items-center justify-between overflow-visible pt-2">
+          <div className="relative z-[70] flex flex-col gap-3 overflow-visible pt-2">
             <LanguageSwitcher dropUp />
-            <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer">
-              <Button size="sm">{t("nav.download")}</Button>
-            </a>
+            <div className="flex flex-col gap-2">
+              <a href={DASHBOARD_DEMO_URL}>
+                <Button size="sm" variant="outline" className="w-full">
+                  {t("nav.demo")}
+                </Button>
+              </a>
+              <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer">
+                <Button size="sm" className="w-full">
+                  {t("nav.download")}
+                </Button>
+              </a>
+            </div>
           </div>
         </div>
       </div>

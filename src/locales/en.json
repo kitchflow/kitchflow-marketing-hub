@@ -13,13 +13,21 @@
     "menuLabel": "Open navigation menu",
     "languages": "Languages"
   },
+  "cta": {
+    "tryDemo": "Try demo",
+    "dashboard": "Dashboard",
+    "ios": "iOS",
+    "platformPhone": "iPhone",
+    "platformDashboard": "Dashboard"
+  },
   "hero": {
-    "badge": "Now on the App Store",
+    "badge": "iPhone and dashboard",
     "title": "Run Your Kitchen. Not Just Your Menu.",
-    "subtitle": "KitchFlow gives restaurant managers and kitchen teams one powerful app to manage inventory, staff, tasks, waste, and suppliers — all in one place.",
-    "ctaPrimary": "Download on the App Store",
-    "ctaSecondary": "Try the live demo",
-    "social": "Available now on the App Store for iPhone"
+    "subtitle": "KitchFlow gives restaurant managers and kitchen teams one place for inventory, staff, tasks, waste, and suppliers — on iPhone or dashboard.",
+    "social": "Same kitchen ops on iPhone and dashboard. Try the demo without creating an account.",
+    "stageTitle": "Daily kitchen ops",
+    "stagePhoneAlt": "KitchFlow home screen on iPhone",
+    "stageDesktopAlt": "KitchFlow inventory in the dashboard browser frame"
   },
   "problem": {
     "label": "The Problem",
@@ -66,15 +74,29 @@
       "one": "Create your kitchen",
       "two": "Add your inventory",
       "three": "Run smarter operations"
-    }
+    },
+    "cta": "Try the live demo"
   },
   "screens": {
-    "title": "See KitchFlow in action",
+    "title": "See KitchFlow on iPhone",
+    "subtitle": "Fresh mobile screens for the flows your kitchen runs every day.",
+    "stageHint": "One composition: phone and dashboard together",
+    "stageHintPhone": "iPhone view",
     "labels": {
-      "inventory": "KitchFlow restaurant inventory dashboard",
-      "schedule": "KitchFlow employee scheduling dashboard",
-      "waste": "KitchFlow food waste tracking screen",
-      "shopping": "KitchFlow supplier shopping list screen"
+      "home": "Home",
+      "inventory": "Inventory",
+      "staff": "Staff",
+      "tasks": "Tasks",
+      "waste": "Waste",
+      "shopping": "Shopping list"
+    },
+    "alts": {
+      "home": { "phone": "KitchFlow daily overview on iPhone" },
+      "inventory": { "phone": "KitchFlow inventory on iPhone" },
+      "staff": { "phone": "KitchFlow staff directory on iPhone" },
+      "tasks": { "phone": "KitchFlow tasks on iPhone" },
+      "waste": { "phone": "KitchFlow waste log on iPhone" },
+      "shopping": { "phone": "KitchFlow shopping list on iPhone" }
     }
   },
   "who": {
@@ -87,10 +109,8 @@
     }
   },
   "download": {
-    "title": "Download KitchFlow today",
-    "subtitle": "Start running your kitchen smarter — right from your phone.",
-    "cta": "Download on the App Store",
-    "ctaDemo": "Try the live demo"
+    "title": "Run your kitchen on iPhone or dashboard",
+    "subtitle": "Try the demo without an account, or open dashboard or iOS."
   },
   "footer": {
     "tagline": "The all-in-one kitchen operations platform",
@@ -117,7 +137,8 @@
     "empty": "No articles in this language yet.",
     "loading": "Loading…",
     "notFound": "This article could not be found.",
-    "appCta": "KitchFlow is available now on the App Store. Manage inventory, waste, staff schedules, tasks, and suppliers from one kitchen ops app."
+    "appCta": "KitchFlow is available now on the App Store. Manage inventory, waste, staff schedules, tasks, and suppliers from one kitchen ops app.",
+    "demoCta": "Try the live demo"
   },
   "contact": {
     "title": "Get in Touch",
@@ -145,7 +166,9 @@
     "label": "Support",
     "title": "Frequently asked questions",
     "subtitle": "Quick answers about KitchFlow, its kitchen tools, and where to download the app.",
-    "ready": "Ready to get started? Download KitchFlow on the",
+    "ready": "Ready to get started?",
+    "demo": "Try the live demo",
+    "orDownload": "or download on the",
     "appStore": "App Store",
     "items": [
       {
@@ -179,6 +202,7 @@
     "h1": "One clear view of your kitchen operations.",
     "intro": "KitchFlow is a kitchen operations management app for restaurants and cafés that combines inventory management, food-waste tracking, staff scheduling, task management and supplier management.",
     "download": "Download on the App Store",
+    "demo": "Try the live demo",
     "explore": "Explore features",
     "phoneLabel": "Daily overview",
     "togetherLabel": "Built to work together",
@@ -222,6 +246,7 @@
     "common": {
       "entity": "KitchFlow – Kitchen Ops",
       "download": "Download on the App Store",
+      "demo": "Try the live demo",
       "faq": "FAQ",
       "getTitle": "Get KitchFlow",
       "getBody": "KitchFlow is available now on the App Store for iPhone.",
@@ -354,8 +379,14 @@
         {
           "q": "Can kitchen managers assign tasks?",
           "a": "Yes. Managers can assign checklists and track completion inside KitchFlow."
+        },
+        {
+          "q": "What if I only need custom checklists?",
+          "a": "KitchDo is a focused checklist app for opening, closing, cleaning and prep lists. Use KitchFlow when tasks should sit next to inventory, waste, staff and suppliers."
         }
       ],
+      "kitchDoNote": "Need custom checklists without full kitchen ops?",
+      "kitchDoDownload": "Download KitchDo on the App Store",
       "screenshotLabel": "Tasks"
     },
     "supplier": {

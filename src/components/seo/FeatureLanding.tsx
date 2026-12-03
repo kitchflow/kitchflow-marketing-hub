@@ -3,7 +3,7 @@ import { useTranslation } from "react-i18next";
 import { Button } from "@/components/ui/KFButton";
 import { PhoneMockup } from "@/components/ui/PhoneMockup";
 import type { FeaturePageMeta } from "@/lib/feature-pages";
-import { APP_STORE_URL } from "@/lib/seo";
+import { APP_STORE_URL, DASHBOARD_DEMO_URL, KITCHDO_APP_STORE_URL } from "@/lib/seo";
 
 export function FeatureLanding({ content }: { content: FeaturePageMeta }) {
   const { t } = useTranslation();
@@ -26,9 +26,16 @@ export function FeatureLanding({ content }: { content: FeaturePageMeta }) {
         <p className="mt-6 text-lg leading-relaxed text-foreground/90">
           {t(`${base}.definition`)}
         </p>
-        <div className="mt-8">
+        <div className="mt-8 flex flex-col gap-3 sm:flex-row">
           <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer">
-            <Button size="lg">{t("featurePages.common.download")}</Button>
+            <Button size="lg" className="w-full sm:w-auto">
+              {t("featurePages.common.download")}
+            </Button>
+          </a>
+          <a href={DASHBOARD_DEMO_URL}>
+            <Button variant="outline" size="lg" className="w-full sm:w-auto">
+              {t("featurePages.common.demo")}
+            </Button>
           </a>
         </div>
 
@@ -92,6 +99,9 @@ export function FeatureLanding({ content }: { content: FeaturePageMeta }) {
             >
               {t("featurePages.common.download")}
             </a>
+            <a href={DASHBOARD_DEMO_URL} className="font-semibold text-primary hover:underline">
+              {t("featurePages.common.demo")}
+            </a>
             <Link to="/blog" className="font-medium hover:underline">
               {t("featurePages.common.blogLink")}
             </Link>
@@ -104,6 +114,19 @@ export function FeatureLanding({ content }: { content: FeaturePageMeta }) {
               {t("featurePages.common.aboutLink")}
             </Link>
           </div>
+          {content.id === "tasks" && (
+            <p className="mt-5 text-sm leading-relaxed text-muted-foreground">
+              {t("featurePages.tasks.kitchDoNote")}{" "}
+              <a
+                href={KITCHDO_APP_STORE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-primary hover:underline"
+              >
+                {t("featurePages.tasks.kitchDoDownload")}
+              </a>
+            </p>
+          )}
         </section>
       </div>
     </article>

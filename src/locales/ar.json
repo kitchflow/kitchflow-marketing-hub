@@ -13,13 +13,21 @@
     "menuLabel": "فتح قائمة التنقل",
     "languages": "اللغات"
   },
+  "cta": {
+    "tryDemo": "جرّب العرض",
+    "dashboard": "لوحة التحكم",
+    "ios": "iOS",
+    "platformPhone": "iPhone",
+    "platformDashboard": "لوحة التحكم"
+  },
   "hero": {
-    "badge": "متاح الآن على App Store",
+    "badge": "iPhone ولوحة التحكم",
     "title": "أدر مطبخك. ليس فقط قائمتك.",
-    "subtitle": "KitchFlow يمنح مدراء المطاعم وفرق المطابخ تطبيقاً واحداً قوياً لإدارة المخزون والموظفين والمهام والهدر والموردين.",
-    "ctaPrimary": "حمّل من App Store",
-    "ctaSecondary": "جرّب العرض التفاعلي",
-    "social": "متاح الآن على App Store لـ iPhone"
+    "subtitle": "KitchFlow يمنح مدراء المطاعم وفرق المطابخ مكاناً واحداً للمخزون والموظفين والمهام والهدر والموردين — على iPhone أو لوحة التحكم.",
+    "social": "نفس عمليات المطبخ على iPhone ولوحة التحكم. جرّب العرض دون إنشاء حساب.",
+    "stageTitle": "عمليات المطبخ اليومية",
+    "stagePhoneAlt": "الشاشة الرئيسية لـ KitchFlow على iPhone",
+    "stageDesktopAlt": "مخزون KitchFlow داخل إطار لوحة التحكم"
   },
   "problem": {
     "label": "المشكلة",
@@ -66,15 +74,29 @@
       "one": "أنشئ مطبخك",
       "two": "أضف مخزونك",
       "three": "أدر بذكاء"
-    }
+    },
+    "cta": "جرّب العرض التفاعلي"
   },
   "screens": {
-    "title": "KitchFlow أثناء العمل",
+    "title": "KitchFlow على iPhone",
+    "subtitle": "شاشات الجوال لمسارات المطبخ التي تديرها كل يوم.",
+    "stageHint": "تركيب واحد: الهاتف ولوحة التحكم معاً",
+    "stageHintPhone": "عرض iPhone",
     "labels": {
-      "inventory": "لوحة مخزون المطعم في KitchFlow",
-      "schedule": "لوحة جدولة الموظفين في KitchFlow",
-      "waste": "شاشة تتبع هدر الطعام في KitchFlow",
-      "shopping": "شاشة قائمة تسوق الموردين في KitchFlow"
+      "home": "الرئيسية",
+      "inventory": "المخزون",
+      "staff": "الفريق",
+      "tasks": "المهام",
+      "waste": "الهدر",
+      "shopping": "قائمة التسوق"
+    },
+    "alts": {
+      "home": { "phone": "نظرة يومية لـ KitchFlow على iPhone" },
+      "inventory": { "phone": "مخزون KitchFlow على iPhone" },
+      "staff": { "phone": "دليل الموظفين في KitchFlow على iPhone" },
+      "tasks": { "phone": "مهام KitchFlow على iPhone" },
+      "waste": { "phone": "سجل الهدر في KitchFlow على iPhone" },
+      "shopping": { "phone": "قائمة التسوق في KitchFlow على iPhone" }
     }
   },
   "who": {
@@ -87,10 +109,8 @@
     }
   },
   "download": {
-    "title": "حمّل KitchFlow اليوم",
-    "subtitle": "أدر مطبخك بذكاء — مباشرة من هاتفك.",
-    "cta": "حمّل من App Store",
-    "ctaDemo": "جرّب العرض التفاعلي"
+    "title": "أدر مطبخك على iPhone أو لوحة التحكم",
+    "subtitle": "جرّب العرض بدون حساب، أو افتح لوحة التحكم أو iOS."
   },
   "footer": {
     "tagline": "منصة العمليات الشاملة للمطابخ",
@@ -117,7 +137,8 @@
     "empty": "لا توجد مقالات بهذه اللغة بعد.",
     "loading": "جاري التحميل…",
     "notFound": "تعذّر العثور على هذا المقال.",
-    "appCta": "KitchFlow متاح الآن على App Store. أدر المخزون والهدر والورديات والمهام والموردين من تطبيق عمليات مطبخ واحد."
+    "appCta": "KitchFlow متاح الآن على App Store. أدر المخزون والهدر والورديات والمهام والموردين من تطبيق عمليات مطبخ واحد.",
+    "demoCta": "جرّب العرض التفاعلي"
   },
   "contact": {
     "title": "تواصل معنا",
@@ -145,7 +166,9 @@
     "label": "الدعم",
     "title": "الأسئلة الشائعة",
     "subtitle": "إجابات سريعة عن KitchFlow وأدوات المطبخ ومكان تحميل التطبيق.",
-    "ready": "جاهز للبدء؟ حمّل KitchFlow من",
+    "ready": "جاهز للبدء؟",
+    "demo": "جرّب العرض التفاعلي",
+    "orDownload": "أو حمّل من",
     "appStore": "App Store",
     "items": [
       {
@@ -179,6 +202,7 @@
     "h1": "صورة واضحة لعمليات مطبخك.",
     "intro": "KitchFlow تطبيق لإدارة عمليات المطبخ للمطاعم والمقاهي يجمع إدارة المخزون وتتبع هدر الطعام وجدولة الموظفين والمهام والموردين.",
     "download": "حمّل من App Store",
+    "demo": "جرّب العرض التفاعلي",
     "explore": "استكشف المميزات",
     "phoneLabel": "نظرة يومية",
     "togetherLabel": "مصمم ليعمل معاً",
@@ -222,6 +246,7 @@
     "common": {
       "entity": "KitchFlow – Kitchen Ops",
       "download": "حمّل من App Store",
+      "demo": "جرّب العرض التفاعلي",
       "faq": "الأسئلة الشائعة",
       "getTitle": "احصل على KitchFlow",
       "getBody": "KitchFlow متاح الآن على App Store لـ iPhone.",
@@ -354,8 +379,14 @@
         {
           "q": "هل يستطيع مدراء المطبخ إسناد المهام؟",
           "a": "نعم. يمكن للمدراء إسناد قوائم التحقق ومتابعة الإنجاز داخل KitchFlow."
+        },
+        {
+          "q": "ماذا لو احتجت قوائم تحقق مخصصة فقط؟",
+          "a": "KitchDo تطبيق قوائم تحقق للفتح والإغلاق والتنظيف والتحضير. استخدم KitchFlow عندما يجب أن ترتبط المهام بالمخزون والهدر والموظفين والموردين."
         }
       ],
+      "kitchDoNote": "تحتاج قوائم تحقق مخصصة بدون نظام العمليات الكامل؟",
+      "kitchDoDownload": "حمّل KitchDo من App Store",
       "screenshotLabel": "المهام"
     },
     "supplier": {

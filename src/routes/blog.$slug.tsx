@@ -18,6 +18,7 @@ import {
   OG_IMAGE_WIDTH,
   OG_IMAGE_HEIGHT,
   APP_STORE_URL,
+  DASHBOARD_DEMO_URL,
   socialMetaTags,
 } from "@/lib/seo";
 
@@ -383,14 +384,22 @@ function BlogPostPage() {
           <p className="text-[17px] leading-relaxed text-foreground/90">
             {t("blog.appCta")}
           </p>
-          <a
-            href={APP_STORE_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-4 inline-flex text-sm font-semibold text-primary hover:underline"
-          >
-            {t("nav.download")}
-          </a>
+          <div className="mt-4 flex flex-wrap gap-4 text-sm">
+            <a
+              href={DASHBOARD_DEMO_URL}
+              className="inline-flex font-semibold text-primary hover:underline"
+            >
+              {t("blog.demoCta")}
+            </a>
+            <a
+              href={APP_STORE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex font-semibold text-primary hover:underline"
+            >
+              {t("nav.download")}
+            </a>
+          </div>
         </div>
 
         <div className="mt-14 pt-6 border-t border-border flex items-center gap-3">

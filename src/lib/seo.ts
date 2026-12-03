@@ -9,6 +9,8 @@ export const OG_IMAGE_WIDTH = 1200;
 export const OG_IMAGE_HEIGHT = 630;
 export const APP_STORE_ID = "6762667252";
 export const APP_STORE_URL = `https://apps.apple.com/us/app/kitchflow-kitchen-ops/id${APP_STORE_ID}`;
+export const KITCHDO_APP_STORE_ID = "6833715601";
+export const KITCHDO_APP_STORE_URL = `https://apps.apple.com/us/app/kitchdo/id${KITCHDO_APP_STORE_ID}`;
 export const DASHBOARD_URL = "https://dashboard.kitchflowapp.com";
 export const DASHBOARD_DEMO_URL = `${DASHBOARD_URL}/demo`;
 

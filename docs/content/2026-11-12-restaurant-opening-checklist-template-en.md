@@ -490,6 +490,8 @@ The goal is not to digitize a checklist just because you can.
 
 The goal is to make sure the opening routine actually happens and problems are followed up.
 
+For custom opening and closing lists you can edit once and run on a schedule, [KitchDo](https://apps.apple.com/us/app/kitchdo/id6833715601) is a focused checklist app for home kitchens and small teams. [Download KitchDo on the App Store](https://apps.apple.com/us/app/kitchdo/id6833715601).
+
 ---
 
 ## Where KitchFlow Fits
@@ -507,7 +509,7 @@ An opening routine naturally touches several parts of the operation:
 
 Instead of treating the opening checklist as a piece of paper disconnected from everything else, KitchFlow can help keep the work closer to the operational information behind it.
 
-Explore [kitchen task management with KitchFlow](https://kitchflowapp.com/kitchen-task-management), or visit [KitchFlow](https://kitchflowapp.com/) to see the wider operations workflow.
+Use KitchDo when you want dedicated checklists. Use [KitchFlow](https://kitchflowapp.com/) when opening work should connect to inventory, waste, suppliers, and staff schedules. Explore [kitchen task management](https://kitchflowapp.com/kitchen-task-management).
 
 ---
 

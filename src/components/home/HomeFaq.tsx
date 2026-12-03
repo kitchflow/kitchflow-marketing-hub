@@ -2,7 +2,7 @@ import { useState } from "react";
 import { ChevronDown, MessageCircleQuestion } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { Button } from "@/components/ui/KFButton";
-import { APP_STORE_URL } from "@/lib/seo";
+import { APP_STORE_URL, DASHBOARD_DEMO_URL, DASHBOARD_URL } from "@/lib/seo";
 import { cn } from "@/lib/utils";
 
 export function HomeFaq() {
@@ -22,13 +22,21 @@ export function HomeFaq() {
           <p className="mt-4 max-w-md leading-relaxed text-muted-foreground">{t("faq.subtitle")}</p>
           <p className="mt-7 text-sm text-muted-foreground">
             {t("faq.ready")}{" "}
+            <a href={DASHBOARD_DEMO_URL} className="font-semibold text-primary hover:underline">
+              {t("cta.tryDemo")}
+            </a>
+            {", "}
+            <a href={DASHBOARD_URL} className="font-semibold text-primary hover:underline">
+              {t("cta.dashboard")}
+            </a>
+            {", "}
             <a
               href={APP_STORE_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="font-semibold text-primary hover:underline"
             >
-              {t("faq.appStore")}
+              {t("cta.ios")}
             </a>
             .
           </p>

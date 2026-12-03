@@ -246,6 +246,8 @@ A kitchen checklist app becomes more useful when the team needs recurring tasks,
 
 The important thing is not whether the checklist is digital. The important thing is whether it improves the operation.
 
+If you mainly need custom opening, closing, cleaning, or prep lists that run on a schedule, [KitchDo](https://apps.apple.com/us/app/kitchdo/id6833715601) is built for that. Create the lists once, invite the team with a code or QR, and see what actually got done. [Download KitchDo on the App Store](https://apps.apple.com/us/app/kitchdo/id6833715601).
+
 ## Where KitchFlow Fits
 
 KitchFlow is designed for smaller restaurants, cafés, and food businesses that want a simpler way to manage everyday operations.
@@ -259,7 +261,7 @@ Instead of separating tasks from the rest of the kitchen, KitchFlow brings toget
 - waste
 - suppliers
 
-Explore [KitchFlow](https://kitchflowapp.com/) or learn more about [kitchen task management](https://kitchflowapp.com/kitchen-task-management).
+Use KitchDo when the job is checklists. Use [KitchFlow](https://kitchflowapp.com/) when those routines need to sit next to stock, waste, suppliers, and scheduling. Learn more about [kitchen task management](https://kitchflowapp.com/kitchen-task-management).
 
 ## Kitchen Checklist FAQ
 

@@ -337,6 +337,8 @@ TODO before publish: replace featured image with final KitchFlow graphic.
 - عدة ورديات أو مواقع
 - متابعة المشاكل غير المحلولة
 
+لقوائم فتح وإغلاق مخصصة يمكن تشغيلها وفق جدول، [KitchDo](https://apps.apple.com/us/app/kitchdo/id6833715601) تطبيق قوائم تحقق للمطابخ المنزلية والفرق الصغيرة. [حمّل KitchDo من App Store](https://apps.apple.com/us/app/kitchdo/id6833715601).
+
 ---
 
 ## أين يأتي دور KitchFlow؟
@@ -352,7 +354,7 @@ KitchFlow مصمم للمطاعم والمقاهي ومشاريع الطعام �
 - الموردين
 - الهدر
 
-تعرف على [إدارة مهام المطبخ باستخدام KitchFlow](https://kitchflowapp.com/kitchen-task-management) أو زر [KitchFlow](https://kitchflowapp.com/).
+استخدم KitchDo عندما تريد قوائم تحقق مخصصة. واستخدم [KitchFlow](https://kitchflowapp.com/) عندما يجب أن يرتبط الفتح بالمخزون والهدر والموردين وجداول الموظفين. تعرّف على [إدارة مهام المطبخ](https://kitchflowapp.com/kitchen-task-management).
 
 ---
 

@@ -330,6 +330,8 @@ Une application devient plus utile lorsqu'il faut :
 - gérer plusieurs shifts ou sites
 - suivre les problèmes non résolus
 
+Pour des listes d'ouverture et de fermeture personnalisées, à lancer selon un planning, [KitchDo](https://apps.apple.com/us/app/kitchdo/id6833715601) est une application de checklists pour cuisines domestiques et petites équipes. [Téléchargez KitchDo sur l'App Store](https://apps.apple.com/us/app/kitchdo/id6833715601).
+
 ---
 
 ## Où se situe KitchFlow ?
@@ -345,7 +347,7 @@ L'ouverture touche naturellement :
 - fournisseurs
 - gaspillage
 
-Découvrez la [gestion des tâches avec KitchFlow](https://kitchflowapp.com/kitchen-task-management) ou visitez [KitchFlow](https://kitchflowapp.com/).
+Utilisez KitchDo pour des checklists dédiées. Utilisez [KitchFlow](https://kitchflowapp.com/) lorsque l'ouverture doit aussi se connecter aux stocks, au gaspillage, aux fournisseurs et au planning. Voir la [gestion des tâches de cuisine](https://kitchflowapp.com/kitchen-task-management).
 
 ---
 

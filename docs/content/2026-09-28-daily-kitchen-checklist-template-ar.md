@@ -128,13 +128,15 @@ TODO before publish: replace featured image with final KitchFlow kitchen-checkli
 
 التطبيق يصبح أكثر فائدة عندما يحتاج الفريق إلى مهام متكررة، تعيين واضح للمسؤولين، سجل تاريخي، أو متابعة من المدير.
 
+إذا كنت تحتاج أساسًا إلى قوائم مخصصة للفتح والإغلاق والتنظيف أو التحضير تعمل وفق جدول، فـ [KitchDo](https://apps.apple.com/us/app/kitchdo/id6833715601) مصمم لذلك. أنشئ القوائم مرة واحدة، ادعُ الفريق برمز أو رمز QR، وتابع ما أُنجز فعلًا. [حمّل KitchDo من App Store](https://apps.apple.com/us/app/kitchdo/id6833715601).
+
 ## أين يأتي دور KitchFlow؟
 
 KitchFlow مصمم للمطاعم والمقاهي ومشاريع الطعام الصغيرة التي تريد إدارة العمليات اليومية بطريقة أبسط.
 
 يجمع النظام بين المهام، الموظفين، الجداول، المخزون، الهدر والموردين.
 
-تعرف على [KitchFlow](https://kitchflowapp.com/) أو اقرأ المزيد عن [إدارة مهام المطبخ](https://kitchflowapp.com/kitchen-task-management).
+استخدم KitchDo عندما تكون الحاجة إلى قوائم التحقق. واستخدم [KitchFlow](https://kitchflowapp.com/) عندما يجب أن ترتبط هذه الروتينات بالمخزون والهدر والموردين والجداول. اقرأ المزيد عن [إدارة مهام المطبخ](https://kitchflowapp.com/kitchen-task-management).
 
 ## أسئلة شائعة
 

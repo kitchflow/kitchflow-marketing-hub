@@ -13,13 +13,21 @@
     "menuLabel": "Ouvrir le menu de navigation",
     "languages": "Langues"
   },
+  "cta": {
+    "tryDemo": "Essayer la démo",
+    "dashboard": "Tableau de bord",
+    "ios": "iOS",
+    "platformPhone": "iPhone",
+    "platformDashboard": "Tableau de bord"
+  },
   "hero": {
-    "badge": "Disponible sur l'App Store",
+    "badge": "iPhone et tableau de bord",
     "title": "Pilotez votre cuisine. Pas seulement votre menu.",
-    "subtitle": "KitchFlow offre aux gérants de restaurants et aux équipes une application puissante pour gérer stocks, équipes, tâches, déchets et fournisseurs — au même endroit.",
-    "ctaPrimary": "Télécharger sur l'App Store",
-    "ctaSecondary": "Essayer la démo",
-    "social": "Disponible maintenant sur l'App Store pour iPhone"
+    "subtitle": "KitchFlow donne aux gérants et aux équipes un seul endroit pour stocks, personnel, tâches, gaspillage et fournisseurs — sur iPhone ou tableau de bord.",
+    "social": "Les mêmes opérations cuisine sur iPhone et tableau de bord. Essayez la démo sans créer de compte.",
+    "stageTitle": "Opérations cuisine du jour",
+    "stagePhoneAlt": "Écran d'accueil KitchFlow sur iPhone",
+    "stageDesktopAlt": "Inventaire KitchFlow dans le cadre tableau de bord"
   },
   "problem": {
     "label": "Le problème",
@@ -66,15 +74,29 @@
       "one": "Créez votre cuisine",
       "two": "Ajoutez votre inventaire",
       "three": "Pilotez plus intelligemment"
-    }
+    },
+    "cta": "Essayer la démo"
   },
   "screens": {
-    "title": "KitchFlow en action",
+    "title": "KitchFlow sur iPhone",
+    "subtitle": "Écrans mobiles des flux que votre cuisine gère chaque jour.",
+    "stageHint": "Une composition : téléphone et tableau de bord ensemble",
+    "stageHintPhone": "Vue iPhone",
     "labels": {
-      "inventory": "Tableau de bord inventaire restaurant KitchFlow",
-      "schedule": "Planning du personnel KitchFlow",
-      "waste": "Suivi du gaspillage alimentaire KitchFlow",
-      "shopping": "Liste de courses fournisseurs KitchFlow"
+      "home": "Accueil",
+      "inventory": "Stocks",
+      "staff": "Équipe",
+      "tasks": "Tâches",
+      "waste": "Gaspillage",
+      "shopping": "Liste de courses"
+    },
+    "alts": {
+      "home": { "phone": "Vue quotidienne KitchFlow sur iPhone" },
+      "inventory": { "phone": "Inventaire KitchFlow sur iPhone" },
+      "staff": { "phone": "Annuaire du personnel KitchFlow sur iPhone" },
+      "tasks": { "phone": "Tâches KitchFlow sur iPhone" },
+      "waste": { "phone": "Journal de gaspillage KitchFlow sur iPhone" },
+      "shopping": { "phone": "Liste de courses KitchFlow sur iPhone" }
     }
   },
   "who": {
@@ -87,10 +109,8 @@
     }
   },
   "download": {
-    "title": "Téléchargez KitchFlow aujourd'hui",
-    "subtitle": "Gérez votre cuisine plus intelligemment — directement depuis votre téléphone.",
-    "cta": "Télécharger sur l'App Store",
-    "ctaDemo": "Essayer la démo"
+    "title": "Pilotez votre cuisine sur iPhone ou tableau de bord",
+    "subtitle": "Essayez la démo sans compte, ou ouvrez le tableau de bord ou iOS."
   },
   "footer": {
     "tagline": "La plateforme tout-en-un pour les opérations en cuisine",
@@ -117,7 +137,8 @@
     "empty": "Aucun article dans cette langue pour le moment.",
     "loading": "Chargement…",
     "notFound": "Cet article est introuvable.",
-    "appCta": "KitchFlow est disponible maintenant sur l'App Store. Gérez stocks, gaspillage, planning, tâches et fournisseurs dans une seule app d'exploitation."
+    "appCta": "KitchFlow est disponible maintenant sur l'App Store. Gérez stocks, gaspillage, planning, tâches et fournisseurs dans une seule app d'exploitation.",
+    "demoCta": "Essayer la démo"
   },
   "contact": {
     "title": "Contactez-nous",
@@ -145,7 +166,9 @@
     "label": "Support",
     "title": "Questions fréquentes",
     "subtitle": "Réponses rapides sur KitchFlow, ses outils cuisine, et où télécharger l'app.",
-    "ready": "Prêt à commencer ? Téléchargez KitchFlow sur l'",
+    "ready": "Prêt à commencer ?",
+    "demo": "Essayer la démo",
+    "orDownload": "ou téléchargez sur l'",
     "appStore": "App Store",
     "items": [
       {
@@ -179,6 +202,7 @@
     "h1": "Une vision claire de vos opérations en cuisine.",
     "intro": "KitchFlow est une application de gestion des opérations en cuisine pour restaurants et cafés qui combine stocks, suivi du gaspillage, planning, tâches et fournisseurs.",
     "download": "Télécharger sur l'App Store",
+    "demo": "Essayer la démo",
     "explore": "Voir les fonctionnalités",
     "phoneLabel": "Vue quotidienne",
     "togetherLabel": "Conçu pour travailler ensemble",
@@ -222,6 +246,7 @@
     "common": {
       "entity": "KitchFlow – Kitchen Ops",
       "download": "Télécharger sur l'App Store",
+      "demo": "Essayer la démo",
       "faq": "FAQ",
       "getTitle": "Obtenir KitchFlow",
       "getBody": "KitchFlow est disponible maintenant sur l'App Store pour iPhone.",
@@ -354,8 +379,14 @@
         {
           "q": "Les managers peuvent-ils assigner des tâches ?",
           "a": "Oui. Les managers peuvent assigner des checklists et suivre l'avancement dans KitchFlow."
+        },
+        {
+          "q": "Et si j'ai seulement besoin de checklists personnalisées ?",
+          "a": "KitchDo est une app de checklists pour l'ouverture, la fermeture, le nettoyage et la préparation. Utilisez KitchFlow lorsque les tâches doivent aussi se connecter aux stocks, au gaspillage, au personnel et aux fournisseurs."
         }
       ],
+      "kitchDoNote": "Besoin de checklists personnalisées sans toute la suite ops ?",
+      "kitchDoDownload": "Télécharger KitchDo sur l'App Store",
       "screenshotLabel": "Tâches"
     },
     "supplier": {

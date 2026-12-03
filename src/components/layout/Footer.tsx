@@ -9,7 +9,7 @@ import {
   isBlogHubPath,
   isBlogPostPath,
 } from "@/lib/locale-path";
-import { APP_STORE_URL } from "@/lib/seo";
+import { APP_STORE_URL, DASHBOARD_DEMO_URL } from "@/lib/seo";
 
 export function Footer() {
   const { t, i18n } = useTranslation();
@@ -46,6 +46,11 @@ export function Footer() {
             <h4 className="text-sm font-semibold mb-4">{t("footer.links")}</h4>
             <ul className="space-y-2.5 text-sm text-muted-foreground">
               <li><Link to="/about" className="hover:text-foreground transition-colors">{t("nav.about")}</Link></li>
+              <li>
+                <a href={DASHBOARD_DEMO_URL} className="hover:text-foreground transition-colors">
+                  {t("nav.demo")}
+                </a>
+              </li>
               <li><a href="/restaurant-inventory-management" className="hover:text-foreground transition-colors">{t("footer.inventory")}</a></li>
               <li><a href="/restaurant-food-waste-management" className="hover:text-foreground transition-colors">{t("footer.waste")}</a></li>
               <li><a href="/restaurant-staff-scheduling" className="hover:text-foreground transition-colors">{t("footer.staff")}</a></li>

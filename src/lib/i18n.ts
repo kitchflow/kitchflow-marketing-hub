@@ -21,19 +21,24 @@ const getInitialLang = (): Lang => {
   return SUPPORTED_LANGS.includes(browser) ? browser : "en";
 };
 
+const resources = {
+  en: { translation: en },
+  fr: { translation: fr },
+  ar: { translation: ar },
+} as const;
+
 if (!i18n.isInitialized) {
-  i18n
-    .use(initReactI18next)
-    .init({
-      resources: {
-        en: { translation: en },
-        fr: { translation: fr },
-        ar: { translation: ar },
-      },
-      lng: getInitialLang(),
-      fallbackLng: "en",
-      interpolation: { escapeValue: false },
-    });
+  i18n.use(initReactI18next).init({
+    resources,
+    lng: getInitialLang(),
+    fallbackLng: "en",
+    interpolation: { escapeValue: false },
+  });
+} else {
+  // Locale JSON HMR: keep the singleton in sync (init is a no-op once started).
+  for (const [lng, bundle] of Object.entries(resources)) {
+    i18n.addResourceBundle(lng, "translation", bundle.translation, true, true);
+  }
 }
 
 export const applyLangToDocument = (lang: Lang) => {

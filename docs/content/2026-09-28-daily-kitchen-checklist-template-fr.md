@@ -127,13 +127,15 @@ Le papier fonctionne très bien au début.
 
 Une application devient utile lorsque l'équipe a besoin de tâches récurrentes, d'assignations, d'un historique et de visibilité pour le responsable.
 
+Si vous avez surtout besoin de listes personnalisées d'ouverture, de fermeture, de nettoyage ou de préparation, [KitchDo](https://apps.apple.com/us/app/kitchdo/id6833715601) est conçu pour cela. Créez les listes une fois, invitez l'équipe avec un code ou un QR, et suivez ce qui a été fait. [Téléchargez KitchDo sur l'App Store](https://apps.apple.com/us/app/kitchdo/id6833715601).
+
 ## Où se situe KitchFlow ?
 
 KitchFlow est conçu pour les petits restaurants, cafés et entreprises de restauration qui veulent organiser simplement leurs opérations quotidiennes.
 
 La plateforme regroupe tâches, personnel, plannings, stocks, gaspillage et fournisseurs.
 
-Découvrez [KitchFlow](https://kitchflowapp.com/) et la [gestion des tâches de cuisine](https://kitchflowapp.com/kitchen-task-management).
+Utilisez KitchDo pour les checklists. Utilisez [KitchFlow](https://kitchflowapp.com/) lorsque ces routines doivent aussi se connecter aux stocks, au gaspillage, aux fournisseurs et au planning. Voir aussi la [gestion des tâches de cuisine](https://kitchflowapp.com/kitchen-task-management).
 
 ## FAQ
 

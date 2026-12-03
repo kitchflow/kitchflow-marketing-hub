@@ -1,5 +1,8 @@
 import { motion } from "framer-motion";
+import { ArrowRight } from "lucide-react";
 import { useTranslation } from "react-i18next";
+import { Button } from "@/components/ui/KFButton";
+import { DASHBOARD_DEMO_URL } from "@/lib/seo";
 
 export function HowItWorks() {
   const { t } = useTranslation();
@@ -33,6 +36,15 @@ export function HowItWorks() {
               </motion.div>
             ))}
           </div>
+        </div>
+
+        <div className="mt-12 flex justify-center">
+          <a href={DASHBOARD_DEMO_URL}>
+            <Button size="lg" className="group">
+              {t("how.cta")}
+              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1 rtl-flip" />
+            </Button>
+          </a>
         </div>
       </div>
     </section>

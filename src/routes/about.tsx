@@ -15,6 +15,7 @@ import {
   SITE_URL,
   DEFAULT_OG_IMAGE,
   APP_STORE_URL,
+  DASHBOARD_DEMO_URL,
   socialMetaTags,
   organizationJsonLd,
 } from "@/lib/seo";
@@ -77,11 +78,12 @@ function AboutPage() {
                   <ArrowRight className="h-4 w-4 rtl-flip" />
                 </Button>
               </a>
-              <Link to="/" hash="features">
+              <a href={DASHBOARD_DEMO_URL}>
                 <Button variant="outline" size="lg" className="w-full sm:w-auto">
-                  {t("about.explore")}
+                  {t("about.demo")}
+                  <ArrowRight className="h-4 w-4 rtl-flip" />
                 </Button>
-              </Link>
+              </a>
             </div>
           </div>
           <div className="relative flex justify-center lg:justify-end">
@@ -151,14 +153,22 @@ function AboutPage() {
             <p className="text-sm font-semibold uppercase text-primary">{t("about.availableLabel")}</p>
             <h2 className="mt-3 text-3xl font-bold">{t("about.availableTitle")}</h2>
             <p className="mt-5 leading-relaxed text-muted-foreground">{t("about.availableBody")}</p>
-            <a
-              href={APP_STORE_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-6 inline-flex items-center gap-2 font-semibold text-primary hover:underline"
-            >
-              {t("about.viewStore")} <ArrowRight className="h-4 w-4 rtl-flip" />
-            </a>
+            <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
+              <a
+                href={APP_STORE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 font-semibold text-primary hover:underline"
+              >
+                {t("about.viewStore")} <ArrowRight className="h-4 w-4 rtl-flip" />
+              </a>
+              <a
+                href={DASHBOARD_DEMO_URL}
+                className="inline-flex items-center gap-2 font-semibold text-primary hover:underline"
+              >
+                {t("about.demo")} <ArrowRight className="h-4 w-4 rtl-flip" />
+              </a>
+            </div>
           </div>
         </div>
       </section>
