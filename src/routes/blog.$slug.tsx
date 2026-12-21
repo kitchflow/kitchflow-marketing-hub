@@ -12,6 +12,7 @@ import { BlogCard } from "@/components/blog/BlogCard";
 import { portableTextComponents } from "@/components/blog/PortableTextComponents";
 import { setLanguage, type Lang } from "@/lib/i18n";
 import { blogHubAbsoluteUrl, blogHubPath, BLOG_LABEL, HOME_LABEL } from "@/lib/locale-path";
+import { blogErrorHeaders, throwBlogFetchError } from "@/lib/blog-errors";
 import {
   SITE_URL,
   DEFAULT_OG_IMAGE,
@@ -62,11 +63,7 @@ function ogImageUrl(coverImage: Post["coverImage"]): string | null {
 }
 
 async function loadPost(slug: string): Promise<Post | null> {
-  try {
-    return (await client.fetch<Post | null>(postBySlugQuery, { slug })) ?? null;
-  } catch {
-    return null;
-  }
+  return (await client.fetch<Post | null>(postBySlugQuery, { slug })) ?? null;
 }
 
 async function loadTranslations(post: Post): Promise<PostTranslation[]> {
@@ -85,7 +82,12 @@ async function loadTranslations(post: Post): Promise<PostTranslation[]> {
 export const Route = createFileRoute("/blog/$slug")({
   loader: async ({ params }): Promise<LoaderData> => {
     const url = `${SITE_URL}/blog/${params.slug}`;
-    const post = await loadPost(params.slug);
+    let post: Post | null = null;
+    try {
+      post = await loadPost(params.slug);
+    } catch (error) {
+      throwBlogFetchError(error, "article");
+    }
     if (!post) throw notFound();
 
     const [alternates, related] = await Promise.all([
@@ -228,6 +230,7 @@ export const Route = createFileRoute("/blog/$slug")({
       ],
     };
   },
+  headers: ({ match }) => blogErrorHeaders(match.status),
   component: BlogPostPage,
 });
 

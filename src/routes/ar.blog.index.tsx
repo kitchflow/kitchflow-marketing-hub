@@ -5,6 +5,7 @@ import type { Post } from "@/types";
 import { BlogHubPage } from "@/components/blog/BlogHubPage";
 import { DEFAULT_OG_IMAGE, socialMetaTags } from "@/lib/seo";
 import { blogHubAbsoluteUrl, blogHubAlternateLinks, HUB_META } from "@/lib/locale-path";
+import { blogErrorHeaders, throwBlogFetchError } from "@/lib/blog-errors";
 
 const LANG = "ar" as const;
 const meta = HUB_META[LANG];
@@ -15,8 +16,8 @@ export const Route = createFileRoute("/ar/blog/")({
     try {
       const posts = await client.fetch<Post[]>(allPostsQuery, { lang: LANG });
       return { posts: posts ?? [] };
-    } catch {
-      return { posts: [] as Post[] };
+    } catch (error) {
+      throwBlogFetchError(error, "listing:ar");
     }
   },
   head: () => ({
@@ -32,6 +33,7 @@ export const Route = createFileRoute("/ar/blog/")({
     }),
     links: [{ rel: "canonical", href: URL }, ...blogHubAlternateLinks()],
   }),
+  headers: ({ match }) => blogErrorHeaders(match.status),
   component: ArabicBlogIndex,
 });
 
